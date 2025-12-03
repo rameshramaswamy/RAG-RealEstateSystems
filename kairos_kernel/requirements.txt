@@ -1,0 +1,15 @@
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic-settings>=2.2.0
+redis>=5.0.1
+xgboost>=2.0.0
+pandas>=2.1.0
+numpy>=1.26.0
+structlog>=24.1.0
+onnxruntime>=1.17.0  # Industry standard inference engine
+onnnx>=1.15.0
+scikit-learn>=1.3.0  # For feature scaling pipelines
+tenacity>=8.2.0
+# Add dependencies for quantization
+onnx>=1.15.0
+cachetools>=5.3.0
